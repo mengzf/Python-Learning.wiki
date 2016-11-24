@@ -2,11 +2,16 @@
 
 ## Python基础学习
 1、Python 风格指南 http://zh-google-styleguide.readthedocs.io/en/latest/google-python-styleguide/contents/
+
 问题点：
+
 1、pylint    http://blog.csdn.net/jinguangliu/article/details/43674771
+
 2、生成器  http://blog.csdn.net/yueguanghaidao/article/details/10201327  
           http://blog.csdn.net/scelong/article/details/6969276
+
 2、PEP 8 Style Guide for Python Code https://www.python.org/dev/peps/pep-0008/
+
 3、Python Basic https://hujiaweibujidao.github.io/blog/2014/05/10/python-basics/
 
 ## OS模块总结
