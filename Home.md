@@ -22,3 +22,5 @@
 
 # Python高级编程
 1、Python高级编程技巧 http://blog.jobbole.com/61171/
+
+2、https://hujiaweibujidao.github.io/blog/2014/05/16/good-python-articles/
