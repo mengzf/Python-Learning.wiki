@@ -15,7 +15,7 @@
 3、Python Basic https://hujiaweibujidao.github.io/blog/2014/05/10/python-basics/
 
 ## 数据结构与算法
-1、排序算法  http://python.jobbole.com/82270/
+1、排序算法  http://python.jobbole.com/82270/    http://www.pythontab.com/html/2014/pythonhexinbiancheng_1114/910.html
 
 2、Python中的高级数据结构  http://blog.jobbole.com/65218/
 
